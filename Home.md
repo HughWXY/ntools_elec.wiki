@@ -1,4 +1,5 @@
 Electrode Localization Toolbox Manual
+
 developed by Hugh Wang (Xiuyuan.Wang at nyumc.org), Department of Neurology, New York University School of Medicine
 
 **Attention**:
@@ -34,7 +35,7 @@ Electrode localization is composed of two parts: manual localization of some of 
  
 ## Manual localization
  
- 
+![](https://photos.app.goo.gl/YGBPI8P1GiYjEQv73) 
 
 Initial electrodes voxel coordinates are given from FSLVIEW. Use the crosshair to find the center of the electrode (best approximation) and enter the coordinates found in red box in above picture into the initial electrodes coordinates text or excel file.
 
