@@ -1,3 +1,4 @@
+Electrode Localization Toolbox Manual
 developed by Hugh Wang (Xiuyuan.Wang at nyumc.org), Department of Neurology, New York University School of Medicine
 
 **Attention**:
